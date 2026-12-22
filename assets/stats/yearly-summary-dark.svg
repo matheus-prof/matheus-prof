@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 220" width="495" height="220" role="img" aria-label="Resumo de Atividades de matheus-prof">
+  <defs>
+    <linearGradient id="ybg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070C1B"/>
+      <stop offset="100%" stop-color="#101936"/>
+    </linearGradient>
+    <linearGradient id="ybar-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00C2FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <clipPath id="clip-yr-dark">
+      <rect x="0.75" y="0.75" width="493.5" height="218.5" rx="14"/>
+    </clipPath>
+    <style>
+      .heading { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-size: 16px; font-weight: 700; }
+      .sub { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-size: 11px; font-weight: 500; }
+      .yr-lbl { font-family: 'Cascadia Code', Consolas, monospace; font-size: 12.5px; font-weight: 700; }
+      .yr-val { font-family: 'Cascadia Code', Consolas, monospace; font-size: 12px; font-weight: 600; }
+      .pill { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-size: 11px; font-weight: 600; }
+    </style>
+  </defs>
+  <g clip-path="url(#clip-yr-dark)">
+    <rect x="0.75" y="0.75" width="493.5" height="218.5" rx="14" fill="url(#ybg-dark)"/>
+    <rect x="0" y="0" width="495" height="4.5" fill="url(#ybar-dark)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="493.5" height="218.5" rx="14" fill="none" stroke="#1E3A5F" stroke-width="1.5"/>
+  <text x="24" y="34" class="heading" fill="#F8FAFC">Activity &amp; Profile Summary</text>
+  <text x="471" y="33" text-anchor="end" class="sub" fill="#94A3B8">Desde 27 Out 2025</text>
+  <line x1="24" y1="47" x2="471" y2="47" stroke="#1E3A5F" stroke-opacity="0.7" stroke-width="1"/>
+  <text x="24" y="89" class="yr-lbl" fill="#F8FAFC">2025</text><rect x="74" y="78" width="290" height="14" rx="7" fill="#162447"/><rect x="74" y="78" width="290.0" height="14" rx="7" fill="#8B5CF6"/><text x="471" y="89" text-anchor="end" class="yr-val" fill="#E2E8F0">7 contrib.</text><text x="24" y="119" class="yr-lbl" fill="#F8FAFC">2026</text><rect x="74" y="108" width="290" height="14" rx="7" fill="#162447"/><rect x="74" y="108" width="41.4" height="14" rx="7" fill="#00C2FF"/><text x="471" y="119" text-anchor="end" class="yr-val" fill="#E2E8F0">1 contrib.</text>
+
+  <line x1="24" y1="154" x2="471" y2="154" stroke="#1E293B" stroke-width="1"/>
+  <rect x="24" y="168" width="140" height="28" rx="7" fill="#0F2143"/>
+  <text x="94" y="186" text-anchor="middle" class="pill" fill="#7DD3FC">2 Públicos • 1 Priv.</text>
+  <rect x="177" y="168" width="140" height="28" rx="7" fill="#0F2143"/>
+  <text x="247" y="186" text-anchor="middle" class="pill" fill="#7DD3FC">2 Seguidores</text>
+  <rect x="330" y="168" width="141" height="28" rx="7" fill="#0F2143"/>
+  <text x="400.5" y="186" text-anchor="middle" class="pill" fill="#7DD3FC">0 Issues • 0 PRs</text>
+</svg>
