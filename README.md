@@ -19,13 +19,13 @@
   <img alt="COPPE/UFRJ" src="https://img.shields.io/badge/COPPE%2FUFRJ-Mestrando_Eng._Produ%C3%A7%C3%A3o-007A3D?style=flat-square&labelColor=00592C">
 </p>
 
-Olá! Sou **Matheus Marques da Silva Ferreira**, **Desenvolvedor de Software Full Stack**, **Professor de Tecnologia da Informação** e **Pesquisador em Inteligência Artificial, Ciência de Dados e Engenharia de Software**, baseado no **Rio de Janeiro, Brasil**.
+Olá! Sou Matheus Marques da Silva Ferreira, Desenvolvedor de Software Full Stack, Professor de Tecnologia da Informação e Pesquisador em Inteligência Artificial, Ciência de Dados e Engenharia de Software, baseado no Rio de Janeiro, Brasil.
 
-Atualmente, atuo como **Professor de TI no SENAC RJ**, **Pesquisador Bolsista na Firjan** e **Desenvolvedor e Pesquisador no laboratório FuzzyLab**, além de contar com trajetória anterior como **Professor de TI na Firjan SENAI**.
+Atualmente, atuo como Professor de TI no SENAC RJ, Pesquisador Bolsista na Firjan e Desenvolvedor e Pesquisador no laboratório FuzzyLab, além de contar com trajetória anterior como Professor de TI na Firjan SENAI.
 
-Sou **Engenheiro de Produção**, **Especialista em Engenharia de Software** e **Mestrando em Engenharia de Produção na COPPE/UFRJ**, com pesquisa dedicada à aplicação da **Lógica Fuzzy na priorização e seleção de requisitos em projetos ágeis**.
+Sou Engenheiro de Produção, Especialista em Engenharia de Software e Mestrando em Engenharia de Produção na COPPE/UFRJ, com pesquisa dedicada à aplicação da Lógica Fuzzy na priorização e seleção de requisitos em projetos ágeis.
 
-Possuo experiência sólida em desenvolvimento **front-end**, **back-end**, **bancos de dados**, **Inteligência Artificial**, **Ciência de Dados** e **gestão de projetos de tecnologia**, unindo engenharia de software prática, docência e pesquisa científica aplicada.
+Possuo experiência sólida em desenvolvimento front-end, back-end, bancos de dados, Inteligência Artificial, Ciência de Dados e gestão de projetos de tecnologia, unindo engenharia de software prática, docência e pesquisa científica aplicada.
 
 <table>
   <tr>
@@ -35,17 +35,17 @@ Possuo experiência sólida em desenvolvimento **front-end**, **back-end**, **ba
     </td>
     <td width="50%" valign="top">
       <b>🎓 Docência & Formação de Talentos</b><br>
-      Professor de TI no <b>SENAC RJ</b> e ex-professor na <b>Firjan SENAI</b>, atuando em programação, bancos de dados, metodologias ágeis e projetos integradores.
+      Professor de TI no SENAC RJ e ex-professor na Firjan SENAI, atuando em programação, bancos de dados, metodologias ágeis e projetos integradores.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <b>🧠 Pesquisa Científica & IA</b><br>
-      Pesquisa aplicada em <b>Inteligência Artificial</b>, <b>Lógica Fuzzy</b>, <b>Aprendizado Federado</b>, <b>Machine Learning</b>, PLN e Visão Computacional na <b>Firjan</b> e no <b>FuzzyLab</b>.
+      Pesquisa aplicada em Inteligência Artificial, Lógica Fuzzy, Aprendizado Federado, Machine Learning, PLN e Visão Computacional na Firjan e no FuzzyLab.
     </td>
     <td width="50%" valign="top">
       <b>📐 Mestrado & Produção Acadêmica</b><br>
-      Mestrando em Engenharia de Produção na <b>COPPE/UFRJ</b>, com artigos publicados em periódicos científicos nas áreas de IA, dados e inclusão digital.
+      Mestrando em Engenharia de Produção na COPPE/UFRJ, com artigos publicados em periódicos científicos nas áreas de IA, dados e inclusão digital.
     </td>
   </tr>
 </table>
