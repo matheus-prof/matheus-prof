@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 256" width="495" height="256" role="img" aria-label="GitHub Streak de matheus-prof">
+  <defs>
+    <linearGradient id="sbg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070C1B"/>
+      <stop offset="100%" stop-color="#101936"/>
+    </linearGradient>
+    <linearGradient id="sbar-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00C2FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <clipPath id="clip-streak-dark">
+      <rect x="0.75" y="0.75" width="493.5" height="254.5" rx="14"/>
+    </clipPath>
+    <style>
+      .heading { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-size: 16px; font-weight: 700; }
+      .sub { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-size: 11px; font-weight: 500; }
+      .big { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-size: 32px; font-weight: 800; }
+      .metric-title { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-size: 12px; font-weight: 700; }
+      .metric-sub { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-size: 10.5px; font-weight: 500; }
+    </style>
+  </defs>
+  <g clip-path="url(#clip-streak-dark)">
+    <rect x="0.75" y="0.75" width="493.5" height="254.5" rx="14" fill="url(#sbg-dark)"/>
+    <rect x="0" y="0" width="495" height="4.5" fill="url(#sbar-dark)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="493.5" height="254.5" rx="14" fill="none" stroke="#1E3A5F" stroke-width="1.5"/>
+  <text x="24" y="34" class="heading" fill="#F8FAFC">Contribution Streak</text>
+  <text x="471" y="33" text-anchor="end" class="sub" fill="#94A3B8">Histórico real</text>
+  <line x1="24" y1="47" x2="471" y2="47" stroke="#1E3A5F" stroke-opacity="0.7" stroke-width="1"/>
+
+  <!-- Column Dividers -->
+  <line x1="168" y1="68" x2="168" y2="230" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="327" y1="68" x2="327" y2="230" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Col 1: Total Contributions -->
+  <text x="90" y="136" text-anchor="middle" class="big" fill="#F8FAFC">13</text>
+  <text x="90" y="170" text-anchor="middle" class="metric-title" fill="#00C2FF">Total</text>
+  <text x="90" y="187" text-anchor="middle" class="metric-title" fill="#E2E8F0">Contribuições</text>
+  <text x="90" y="212" text-anchor="middle" class="metric-sub" fill="#94A3B8">Desde 27 Out 2025</text>
+
+  <!-- Col 2: Current Streak (Ring) -->
+  <circle cx="247.5" cy="126" r="42" fill="none" stroke="#162447" stroke-width="5"/>
+  <circle cx="247.5" cy="126" r="42" fill="none" stroke="url(#sbar-dark)" stroke-width="5" stroke-dasharray="198 66" stroke-linecap="round"/>
+  <text x="247.5" y="136" text-anchor="middle" class="big" fill="#00C2FF">0</text>
+  <text x="247.5" y="187" text-anchor="middle" class="metric-title" fill="#F8FAFC">Sequência Atual (dias)</text>
+  <text x="247.5" y="212" text-anchor="middle" class="metric-sub" fill="#94A3B8">Sem sequência ativa</text>
+
+  <!-- Col 3: Longest Streak -->
+  <text x="411" y="136" text-anchor="middle" class="big" fill="#8B5CF6">1</text>
+  <text x="411" y="170" text-anchor="middle" class="metric-title" fill="#8B5CF6">Maior Sequência</text>
+  <text x="411" y="187" text-anchor="middle" class="metric-title" fill="#E2E8F0">(dia)</text>
+  <text x="411" y="212" text-anchor="middle" class="metric-sub" fill="#94A3B8">22 Dez 2026</text>
+</svg>

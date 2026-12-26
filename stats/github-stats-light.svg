@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 256" width="495" height="256" role="img" aria-label="GitHub Stats de matheus-prof">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FBFF"/>
+      <stop offset="100%" stop-color="#F2EEFF"/>
+    </linearGradient>
+    <linearGradient id="bar-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <clipPath id="clip-stats-light">
+      <rect x="0.75" y="0.75" width="493.5" height="254.5" rx="14"/>
+    </clipPath>
+    <style>
+      .heading { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-size: 16px; font-weight: 700; }
+      .sub { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-size: 11px; font-weight: 500; }
+      .label { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-size: 13px; font-weight: 500; }
+      .value { font-family: 'Cascadia Code', Consolas, 'Segoe UI', monospace; font-size: 13.5px; font-weight: 700; }
+    </style>
+  </defs>
+  <g clip-path="url(#clip-stats-light)">
+    <rect x="0.75" y="0.75" width="493.5" height="254.5" rx="14" fill="url(#bg-light)"/>
+    <rect x="0" y="0" width="495" height="4.5" fill="url(#bar-light)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="493.5" height="254.5" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="24" y="34" class="heading" fill="#0A1633">GitHub Stats • @matheus-prof</text>
+  <text x="471" y="33" text-anchor="end" class="sub" fill="#475569">Dados reais • 2026-12-26</text>
+  <line x1="24" y1="47" x2="471" y2="47" stroke="#CBD5E1" stroke-opacity="0.7" stroke-width="1"/>
+  <circle cx="28" cy="72" r="4" fill="#0284C7"/><text x="42" y="76" class="label" fill="#1E293B">Total de Contribuições</text><text x="468" y="76" text-anchor="end" class="value" fill="#0A1633">13</text><line x1="24" y1="87" x2="471" y2="87" stroke="#E2E8F0" stroke-width="1"/><circle cx="28" cy="100" r="4" fill="#2563EB"/><text x="42" y="104" class="label" fill="#1E293B">Atividade no Último Ano</text><text x="468" y="104" text-anchor="end" class="value" fill="#0A1633">6</text><line x1="24" y1="115" x2="471" y2="115" stroke="#E2E8F0" stroke-width="1"/><circle cx="28" cy="128" r="4" fill="#7C3AED"/><text x="42" y="132" class="label" fill="#1E293B">Total de Commits</text><text x="468" y="132" text-anchor="end" class="value" fill="#0A1633">9</text><line x1="24" y1="143" x2="471" y2="143" stroke="#E2E8F0" stroke-width="1"/><circle cx="28" cy="156" r="4" fill="#F59E0B"/><text x="42" y="160" class="label" fill="#1E293B">Estrelas Recebidas</text><text x="468" y="160" text-anchor="end" class="value" fill="#0A1633">0</text><line x1="24" y1="171" x2="471" y2="171" stroke="#E2E8F0" stroke-width="1"/><circle cx="28" cy="184" r="4" fill="#10B981"/><text x="42" y="188" class="label" fill="#1E293B">Pull Requests</text><text x="468" y="188" text-anchor="end" class="value" fill="#0A1633">0</text><line x1="24" y1="199" x2="471" y2="199" stroke="#E2E8F0" stroke-width="1"/><circle cx="28" cy="212" r="4" fill="#3B82F6"/><text x="42" y="216" class="label" fill="#1E293B">Repositórios (Públicos / Total)</text><text x="468" y="216" text-anchor="end" class="value" fill="#0A1633">3 / 3</text>
+</svg>
